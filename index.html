@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nura Beauty | Premium Skincare</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=block"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="bg-white overflow-x-hidden">
+    <!-- Loader Screen -->
+    <div id="loader-wrapper">
+      <div class="loader-logo font-script text-primary-dark">Nura Beauty</div>
+      <div class="loader-bar"></div>
+    </div>
+
+    <div class="fade-in">
+      <!-- Header -->
+      <header
+        class="py-6 px-6 md:px-12 flex justify-between items-center bg-white sticky top-0 z-50"
+      >
+        <div class="text-3xl font-script text-primary-dark">Nura Beauty</div>
+        <nav
+          class="hidden md:flex gap-8 text-sm uppercase tracking-widest font-medium"
+        >
+          <a href="#" class="hover:opacity-60 transition">Shop</a>
+          <a href="#" class="hover:opacity-60 transition">About</a>
+          <a href="#" class="hover:opacity-60 transition">Our Story</a>
+          <a href="#" class="hover:opacity-60 transition">Contact</a>
+        </nav>
+        <button class="md:hidden flex flex-col gap-1.5">
+          <span class="w-6 h-0.5 bg-primary-dark"></span>
+          <span class="w-6 h-0.5 bg-primary-dark"></span>
+          <span class="w-6 h-0.5 bg-primary-dark"></span>
+        </button>
+      </header>
+
+      <!-- Hero Section -->
+      <section
+        class="bg-primary bg-hero-image min-h-[600px] flex flex-col items-center justify-center px-6 md:px-12 py-12 md:py-20 relative overflow-hidden"
+      >
+        <div class="w-full max-w-3xl text-center z-10">
+          <h1
+            class="text-4xl md:text-6xl font-serif text-primary-dark mb-6 leading-tight"
+          >
+            Beauty that Begins <br />
+            with You
+          </h1>
+          <p
+            class="text-lg md:text-xl text-primary-dark/80 mb-10 max-w-md mx-auto"
+          >
+            Premium skincare designed to bring out your most luminous self.
+          </p>
+          <a
+            href="#"
+            class="inline-block px-10 py-3 border border-white text-primary-dark bg-white/20 backdrop-blur-sm rounded-full hover:bg-white hover:text-primary transition-all duration-300 font-medium"
+          >
+            Shop the Collection
+          </a>
+        </div>
+      </section>
+
+      <!-- Our Bestsellers -->
+      <section class="py-20 px-6 md:px-12 bg-white">
+        <h2
+          class="text-3xl md:text-5xl font-serif text-center text-primary-dark mb-16"
+        >
+          Our Bestsellers
+        </h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <!-- Product 1 -->
+          <div class="flex flex-col items-center h-full">
+            <div
+              class="w-full aspect-[4/5] bg-gray-200 mb-6 flex items-center justify-center overflow-hidden"
+            >
+              <img
+                src="assets/crema.jpg"
+                alt="crema"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <h3 class="font-serif text-xl mb-1 text-center">
+              Radiance Renewal Serum
+            </h3>
+            <p class="text-sm text-gray-500 mb-4 px-4 text-center">
+              Glow-boosting hydration for luminous skin.
+            </p>
+            <button
+              class="w-full py-2 bg-primary-dark text-white hover:bg-opacity-90 transition rounded-sm uppercase text-xs tracking-widest font-bold mt-auto"
+            >
+              Add to Cart
+            </button>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="flex flex-col items-center h-full">
+            <div
+              class="w-full aspect-[4/5] bg-gray-200 mb-6 flex items-center justify-center overflow-hidden"
+            >
+              <img
+                src="assets/makeup.jpg"
+                alt="makeup"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <h3 class="font-serif text-xl mb-1 text-center">
+              HydroSilk Moisturizer
+            </h3>
+            <p class="text-sm text-gray-500 mb-4 px-4 text-center">
+              Deeply hydrating, non-greasy formula.
+            </p>
+            <button
+              class="w-full py-2 bg-primary-dark text-white hover:bg-opacity-90 transition rounded-sm uppercase text-xs tracking-widest font-bold mt-auto"
+            >
+              Add to Cart
+            </button>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="flex flex-col items-center h-full">
+            <div
+              class="w-full aspect-[4/5] bg-gray-200 mb-6 flex items-center justify-center overflow-hidden"
+            >
+              <img
+                src="assets/skin-care.jpg"
+                alt="skin-care"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <h3 class="font-serif text-xl mb-1 text-center">
+              Velvet Lip Nectar
+            </h3>
+            <p class="text-sm text-gray-500 mb-4 px-4 text-center">
+              Nourishing lip treatment with a hint of tint.
+            </p>
+            <button
+              class="w-full py-2 bg-primary-dark text-white hover:bg-opacity-90 transition rounded-sm uppercase text-xs tracking-widest font-bold mt-auto"
+            >
+              Add to Cart
+            </button>
+          </div>
+
+          <!-- Product 4 -->
+          <div class="flex flex-col items-center h-full">
+            <div
+              class="w-full aspect-[4/5] bg-gray-200 mb-6 flex items-center justify-center overflow-hidden"
+            >
+              <img
+                src="assets/back.jpg"
+                alt="back"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <h3 class="font-serif text-xl mb-1 text-center">
+              Botanic Cleanse Gel
+            </h3>
+            <p class="text-sm text-gray-500 mb-4 px-4 text-center">
+              Gentle refreshing cleanser for all skin types.
+            </p>
+            <button
+              class="w-full py-2 bg-primary-dark text-white hover:bg-opacity-90 transition rounded-sm uppercase text-xs tracking-widest font-bold mt-auto"
+            >
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Promotional Section -->
+      <section class="bg-accent py-16 px-6 md:px-12">
+        <div
+          class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12"
+        >
+          <div class="w-full md:w-1/2">
+            <h2 class="text-4xl md:text-5xl font-serif text-primary-dark mb-6">
+              Spring Beauty Sale <br />
+              Up to 40% OFF
+            </h2>
+            <p class="text-lg text-primary-dark/70 mb-8 max-w-md italic">
+              Fresh formulas. Soft hues. Skin that glows like spring mornings.
+            </p>
+            <a
+              href="#"
+              class="inline-block px-10 py-3 bg-primary-dark text-white rounded-full hover:opacity-90 transition uppercase text-sm tracking-widest font-semibold"
+            >
+              Shop Now
+            </a>
+            <p
+              class="mt-4 text-[10px] text-gray-400 uppercase tracking-tighter"
+            >
+              Limited edition. While supplies last. No rainchecks.
+            </p>
+          </div>
+          <div class="w-full md:w-1/2">
+            <div
+              class="w-full aspect-square md:aspect-video bg-gray-300 rounded shadow-2xl flex items-center justify-center overflow-hidden"
+            >
+              <img
+                src="assets/heart.jpg"
+                alt="heart"
+                class="w-full h-full object-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Info & Socials -->
+      <section class="py-20 px-6 md:px-12 bg-secondary">
+        <div
+          class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 text-center md:text-left"
+        >
+          <!-- Testimonial -->
+          <div>
+            <h4 class="font-serif text-xl mb-4">Loved by Thousands</h4>
+            <div
+              class="flex justify-center md:justify-start gap-1 text-yellow-500 mb-4"
+            >
+              ★ ★ ★ ★ ★
+            </div>
+            <p class="italic text-primary-dark/80 line-clamp-3">
+              "My skin has never looked this fresh. The serum is magic."
+            </p>
+            <span class="block mt-4 text-sm font-bold uppercase tracking-widest"
+              >— Tasha M.</span
+            >
+          </div>
+
+          <!-- Brand Vision -->
+          <div>
+            <h4 class="font-serif text-xl mb-4">
+              Ready to glow like never before?
+            </h4>
+            <p class="text-primary-dark/70 leading-relaxed text-sm">
+              Join thousands who've transformed their skincare with clean,
+              effective, and feel-good formulas — made for real skin. Explore
+              the collection and find your new daily essentials.
+            </p>
+            <div class="mt-8 flex justify-center md:justify-start">
+              <div class="w-16 h-1 bg-primary-dark/20"></div>
+            </div>
+          </div>
+
+          <!-- Minimal Icon/Image -->
+          <div class="flex flex-col items-center">
+            <div
+              class="w-48 h-48 bg-gray-300 rounded-lg shadow-sm flex items-center justify-center overflow-hidden"
+            >
+              <img
+                src="assets/flower.jpg"
+                alt="flower"
+                class="w-full h-full object-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer
+        class="bg-white pt-20 pb-10 px-6 md:px-12 border-t border-primary"
+      >
+        <div class="max-w-6xl mx-auto">
+          <div
+            class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-20 text-center md:text-left"
+          >
+            <!-- Branding -->
+            <div class="md:col-span-1">
+              <div class="text-3xl font-script text-primary-dark mb-6">
+                Nura Beauty
+              </div>
+              <p class="text-sm text-gray-500 leading-relaxed">
+                123 Bloom Avenue, Rosewood, CA 90210<br />
+                Mon-Fri: 9am - 5pm PST
+              </p>
+              <div class="mt-6 text-sm text-gray-500">
+                <p>Email: hello@nurabeauty.com</p>
+                <p>Phone: +1 555-012-3456</p>
+              </div>
+            </div>
+
+            <!-- Links 1 -->
+            <div>
+              <h5
+                class="text-sm font-bold uppercase tracking-widest mb-6 border-b border-primary inline-block pb-1"
+              >
+                Quick Links:
+              </h5>
+              <ul class="flex flex-col gap-3 text-sm text-gray-400">
+                <li>
+                  <a href="#" class="hover:text-primary-dark transition"
+                    >Sets</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="hover:text-primary-dark transition"
+                    >Glow</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="hover:text-primary-dark transition"
+                    >Mist</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="hover:text-primary-dark transition"
+                    >Blog</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="hover:text-primary-dark transition"
+                    >Contact</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="hover:text-primary-dark transition"
+                    >Returns & Shipping</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="hover:text-primary-dark transition"
+                    >Terms of Service</a
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <!-- Spacer for layout -->
+            <div></div>
+
+            <!-- Socials -->
+            <div>
+              <h5
+                class="text-sm font-bold uppercase tracking-widest mb-6 border-b border-primary inline-block pb-1"
+              >
+                Follow Us:
+              </h5>
+              <div class="flex justify-center md:justify-start gap-4">
+                <div
+                  class="w-10 h-10 rounded-full bg-gray-200 flex items-center justify-center text-primary-dark hover:bg-accent transition cursor-pointer"
+                >
+                  <img
+                    src="assets/icons/facebook-f-brands-solid-full.svg"
+                    alt="facebook"
+                    class="w-8 h-8"
+                  />
+                </div>
+                <div
+                  class="w-10 h-10 rounded-full bg-gray-200 flex items-center justify-center text-primary-dark hover:bg-accent transition cursor-pointer"
+                >
+                  <img
+                    src="assets/icons/instagram-brands-solid-full.svg"
+                    alt="instagram"
+                    class="w-8 h-8"
+                  />
+                </div>
+                <div
+                  class="w-10 h-10 rounded-full bg-gray-200 flex items-center justify-center text-primary-dark hover:bg-accent transition cursor-pointer"
+                >
+                  <img
+                    src="assets/icons/x-twitter-brands-solid-full.svg"
+                    alt="twitter"
+                    class="w-8 h-8"
+                  />
+                </div>
+                <div
+                  class="w-10 h-10 rounded-full bg-gray-200 flex items-center justify-center text-primary-dark hover:bg-accent transition cursor-pointer"
+                >
+                  <img
+                    src="assets/icons/tiktok-brands-solid-full.svg"
+                    alt="tiktok"
+                    class="w-8 h-8"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="text-center pt-10 border-t border-primary/30">
+            <p class="text-[10px] text-gray-400 uppercase tracking-widest">
+              &copy; 2024 Nura Beauty. All rights reserved.
+            </p>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

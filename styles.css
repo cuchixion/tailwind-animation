@@ -1,0 +1,179 @@
+:root {
+  /* Color Palette */
+  --primary-dark: #4a2c2c;
+  --primary: #d6a4a4;
+  --secondary: #fdf2f2;
+  --accent: #f9ebea;
+  --border-color: #e2b4b4;
+
+  /* Typography */
+  --font-main: "Inter", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-script: "Great Vibes", cursive;
+}
+
+body {
+  font-family: var(--font-main);
+  color: var(--primary-dark);
+  overflow: hidden;
+  animation: lockScroll 0.1s forwards;
+  animation-delay: 2.8s;
+}
+
+@keyframes lockScroll {
+  to {
+    overflow: auto;
+  }
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.font-script {
+  font-family: var(--font-script);
+}
+
+.bg-primary {
+  background-color: var(--primary);
+}
+
+.bg-secondary {
+  background-color: var(--secondary);
+}
+
+.bg-accent {
+  background-color: var(--accent);
+}
+
+.text-primary {
+  color: var(--primary);
+}
+
+.text-primary-dark {
+  color: var(--primary-dark);
+}
+
+.bg-primary-dark {
+  background-color: var(--primary-dark);
+}
+
+.border-primary {
+  border-color: var(--border-color);
+}
+
+.bg-hero-image {
+  background-image: url("assets/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.bg-hero-image::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(214, 164, 164, 0.4);
+  z-index: 1;
+}
+
+.bg-hero-image > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* --- Animaciones de Carga --- */
+
+/* 1. Loader Principal (Pantalla de carga) */
+#loader-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  animation: fadeOutLoader 0.5s ease-in-out forwards;
+  animation-delay: 2.5s;
+}
+
+.loader-logo {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  animation: pulse 2s infinite ease-in-out;
+}
+
+.loader-bar {
+  width: 150px;
+  height: 2px;
+  background: var(--accent);
+  position: relative;
+  overflow: hidden;
+}
+
+.loader-bar::after {
+  content: "";
+  position: absolute;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: var(--primary-dark);
+  animation: loading 1.5s infinite ease-in-out;
+}
+
+/* 2. Animación de entrada suave para el contenido */
+.fade-in {
+  opacity: 0;
+  animation: fadeInContent 1s ease-out forwards;
+  animation-delay: 2.8s;
+}
+
+/* --- Keyframes --- */
+@keyframes loading {
+  0% {
+    left: -100%;
+  }
+  50% {
+    left: 0;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.5;
+    transform: scale(0.95);
+  }
+}
+
+@keyframes fadeOutLoader {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+@keyframes fadeInContent {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
